@@ -1,0 +1,66 @@
+  {
+    "title": "Poulet rôti aux herbes",
+    "ingredients": ["1 poulet entier (1,5 kg)","3 gousses d'ail","2 cuillères à soupe d'huile d'olive","1 bouquet de thym","1 bouquet de romarin","sel","poivre","2 citrons"],
+    "instructions": [
+      "1. Préchauffez le four à 200°C.",
+      "2. Frottez le poulet avec l'huile d'olive, le sel et le poivre.",
+      "3. Farcissez l'intérieur avec 1 citron coupé en deux, l'ail et les herbes.",
+      "4. Placez le poulet dans un plat et ajoutez le second citron coupé en quartiers autour",
+      "5. Rôtissez pendant 1h30, en arrosant avec le jus toutes les 20 minutes.",
+      "6. Laissez reposer 10 minutes avant de découper."],
+    "prepTime": 15,
+    "cureTime": 90,
+    "difficulty": "facile",
+    "category": "plat"
+  }
+
+  {
+    "title": "Soupe de potimarron",
+    "ingredients": ["1 potimarron (800g)","1 oignon","2 gousses d'ail","500ml de bouillon de légumes","100ml de crème fraîche","sel","poivre","1 pincée de muscade"],
+    "instructions": [
+      "1. Épluchez et coupez le potimarron en cubes.",
+      "2. Faites revenir l'oignon et l'ail dans une casserole avec un peu d'huile.",
+      "3. Ajoutez le potimarron et le bouillon, laissez mijoter 25 minutes.",
+      "4. Mixez jusqu'à obtenir une texture lisse.",
+      "5. Incorporez la crème fraîche, la muscade, le sel et le poivre.",
+      "6. Servez chaud avec du pain grillé."
+      ],
+    "prepTime": 15,
+    "cureTime": 25,
+    "difficulty": "difficile",
+    "category": "entrée"
+  }
+
+  {
+    "title": "Tarte aux pommes classique",
+    "ingredients": ["5 pommes Golden", "200g de farine", "100g de beurre", "80g de sucre", "1 oeuf", "1 pincée de sel", "2 cuillères à soupe de compote de pommes", "1 cuillère à café de cannelle"],
+    "instructions": [
+      "1. Préparez la pâte : mélangez la farine, le beurre, le sel et l'oeuf. Formez une boule et laissez reposer 30 minutes au frais.",
+      "2. Étalez la pâte et placez-la dans un moule à tarte.",
+      "3. Étalez la compote sur le fond de tarte.",
+      "4. Épluchez et coupez les pommes en fines tranches, disposez-les en rosace.",
+      "5. Saupoudrez de sucre et de cannelle.\n6. Cuisez au four à 180°C pendant 35 minutes."
+      ],
+    "prepTime": 20,
+    "cureTime": 35,
+    "difficulty": "moyen",
+    "category": "dessert"
+}
+
+{
+  "title": "Quiche lorraine",
+  "ingredients": ["200g de pâte brisée", "200g de lardons fumés", "3 oeufs", "200ml de crème fraîche", "150ml de lait", "100g de gruyère râpé", "1 pincée de muscade", "sel", "poivre"],
+  "instructions": [
+    "1. Préchauffez le four à 180°C.",
+    "2. Étalez la pâte brisée et placez-la dans un moule à tarte, piquez le fond avec une fourchette.",
+    "3. Faites revenir les lardons dans une poêle sans matière grasse, puis égouttez-les.",
+    "4. Dans un bol, battez les œufs avec la crème fraîche, le lait, la muscade, le sel et le poivre.",
+    "5. Répartissez les lardons et le gruyère râpé sur le fond de tarte.",
+    "6. Versez le mélange d’œufs et de crème par-dessus.",
+    "7. Cuisez au four pendant 35 à 40 minutes jusqu’à ce que la quiche soit dorée."
+  ],
+  "prepTime": 15,
+  "cureTime": 40,
+  "difficulty": "moyen",
+  "category": "plat"
+}
